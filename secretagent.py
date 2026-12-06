@@ -14,3 +14,33 @@ print("speed rating :",speed_rating, " --> type :", type(speed_rating))
 print("mission count :",mission_count, " --> type :", type(mission_count))
 print("height m:",height_m, " --> type :", type(height_m))
 print("is active :",is_active, " --> type :", type(is_active))
+
+agent_number_text = str(agent_number)
+mission_count_text = str(mission_count)
+speed_rating_text = str(speed_rating)
+status_text = str(is_active)
+
+print("agent number :",agent_number_text, " --> type :", type(agent_number_text))
+print("speed rating :",speed_rating_text, " --> type :", type(speed_rating_text))
+print("mission count :",mission_count_text, " --> type :", type(mission_count_text))
+print("is active :",status_text, " --> type :", type(status_text))
+
+first_three = name[0:3]
+last_letter = name[-1]
+code_name = first_three + last_letter
+print("First 3 letters of name : ",first_three)
+print("Last letter of name : ",last_letter)
+print("Secret code name : ",code_name)
+
+reversed_gadget = gadget[::-1]
+print("reversed_gadget : ",reversed_gadget)
+
+badge_line_1 = "Agent : "+code_name.upper()
+badge_line_2 = "ID : "+agent_number_text+"MIssion :"+mission_count_text
+badge_line_3 = "SECRET GADGET CODE"+reversed_gadget.upper()
+
+print("===========SECRET AGENT===============")
+print(badge_line_1)
+print(badge_line_2)
+print(badge_line_3)
+print("========================================")
